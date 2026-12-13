@@ -5,24 +5,24 @@
 }:
 
 let
-  version = "2.1.341";
+  version = "2.1.346";
 
   platformMap = {
     "aarch64-darwin" = {
       npmPlatform = "darwin-arm64";
-      sha256 = "16fj7ckw78bkdm151lvawmh7b09bsl5fydkqrp8npp6i67nh5f4b";
+      sha256 = "1cd3klnkwnlz45mlmiab04hc6d5yblr9s1qnrid0l0zjwzci8bh2";
     };
     "x86_64-darwin" = {
       npmPlatform = "darwin-x64";
-      sha256 = "148kmkm4vfrc1gjaymn7zbmdn8s3d1jvyjaafymiqx3qad7drsyg";
+      sha256 = "09aqyb0rlrppgws5p33b3ll060l2896avg46ckl5l8lg4afl0q7v";
     };
     "x86_64-linux" = {
       npmPlatform = "linux-x64";
-      sha256 = "0r83465k06z18gn10mw8n78nz36yj1nddkq8zcbl6wp4y1h8dzp2";
+      sha256 = "16mx2wm80w1ganvw2g0c43ikgqy7c6zmk287izwgari44dbh44wr";
     };
     "aarch64-linux" = {
       npmPlatform = "linux-arm64";
-      sha256 = "057cm9q87k7nnczrgpsik8rx22ah9vq00nmagvhj2wbxw01m516p";
+      sha256 = "0qmykfkc7qy7hrdh753aiidswv9b4z78bbbwn5sz0k471n7rbcqc";
     };
   };
 
