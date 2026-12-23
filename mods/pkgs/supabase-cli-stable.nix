@@ -8,24 +8,24 @@
 }:
 
 let
-  version = "3.7.0";
+  version = "3.8.0";
 
   platformMap = {
     "aarch64-darwin" = {
       releaseTarget = "darwin_arm64";
-      hash = "sha256-aJTd4zm6S0IXobbSM2xcrl1q8L9jLu8SiOUDrhm0Duc=";
+      hash = "sha256-RyWN7fLi1ZrYrkumhU/YQTYrjZQsQSiaiJmK60MdDXk=";
     };
     "x86_64-darwin" = {
       releaseTarget = "darwin_amd64";
-      hash = "sha256-YwENCDOnZHmt38Ze1j6irs2anJ030/BXrZQZjcWJykk=";
+      hash = "sha256-bLh8JKuHFwOvx3tJz5m/vlfUbMfUrpdbDVFBFXvzXhw=";
     };
     "x86_64-linux" = {
       releaseTarget = "linux_amd64";
-      hash = "sha256-0uh+r3n5bc5Hw/v7EW4Og6/djUvIxe+DJh1OsHTms8E=";
+      hash = "sha256-JAADmneegCvWs0fhUxYra8IumWHRYOP6vhTQMqnf/JY=";
     };
     "aarch64-linux" = {
       releaseTarget = "linux_arm64";
-      hash = "sha256-mNnRyUI2NJ/rmxYGJSSQd9dZ1m6nnsrczux3pJO2tfM=";
+      hash = "sha256-0khti5iGGwUbVKaPbo36eSSNMOs89JAvbpgHSTJKvpA=";
     };
   };
 
