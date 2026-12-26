@@ -17,7 +17,7 @@ jobs:
           extra_nix_config: |
             extra-trusted-public-keys = adaptivereader.cachix.org-1:AoiyYyEjcXjS0Ci77VIubWfUKOusjweA7S43UYkC/sw= cache.g7c.us:dSWpE2B5zK/Fahd7npIQWM4izRnVL+a4LiCAnrjdoFY=
             extra-substituters = https://adaptivereader.cachix.org https://cache.g7c.us
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         if: github.ref == 'refs/heads/main' || contains(github.ref, 'updates-nix')
         with:
           name: adaptivereader
