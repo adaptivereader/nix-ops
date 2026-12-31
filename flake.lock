@@ -216,11 +216,11 @@
         "vscode-server": "vscode-server"
       },
       "locked": {
-        "lastModified": 1798581350,
-        "narHash": "sha256-a/G7st2KBrC55W4jyshNC6M5da7tP2//iuMJJMroJh4=",
+        "lastModified": 1798662095,
+        "narHash": "sha256-cmxi7wXe3zyneGqx0M8xfNuCb9eHnjNbnhBa1KWKDCs=",
         "owner": "jpetrucciani",
         "repo": "nix",
-        "rev": "cb1fa49e2707c273ecc76480f0b6a71640b92783",
+        "rev": "a124213b868ce0b89d6a9d4832e00b95816d5c55",
         "type": "github"
       },
       "original": {
@@ -475,11 +475,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1798465808,
-        "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
-        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "lastModified": 1798585937,
+        "narHash": "sha256-LNNNUudYrY2Rjkjh9I+2lI4ZL5zYsYkN26Wcy152fX0=",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1153835.c4761e97a7a1/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1155246.0a961f2ba865/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
